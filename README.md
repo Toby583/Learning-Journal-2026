@@ -122,6 +122,16 @@ The code works perfectly and is controlled via a speed variable, the next step w
 
 <img width="1146" height="696" alt="image" src="https://github.com/user-attachments/assets/8603ee0a-6f41-452f-aa10-076893579908" />
 
+FOR TIME JOURNAL: 27/11/2026 - 1 hour / Finished component 3 - Moving Platforms
+
+# 29 11 2026 - COMPONENT 3 - Moving Platforms
+
+Today I finished up component 3 by writing the documentation.
+
+<img width="1814" height="755" alt="image" src="https://github.com/user-attachments/assets/d05df593-4e37-4842-a86b-5c99f19e7403" />
+
+FOR TIME JOURNAL: 29/11/2026 - 1 hour / Wrote the documentation for Component 3
+
 
 
 
