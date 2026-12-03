@@ -142,6 +142,11 @@ From this tutorial, I am using its section for typing the lines instead of insta
 
 <img width="822" height="713" alt="image" src="https://github.com/user-attachments/assets/91a8404d-d490-4075-96a0-ec84148f16b3" />
 
+I got stuck on a problem of when you are allowed to respond, the index doesn't switch to 1, the 2nd line. I showed my code to Google Gemini and it fixed the bugs I had.
+
+<img width="753" height="419" alt="image" src="https://github.com/user-attachments/assets/ff80d013-1c5e-42a3-9bf3-e09a00c9acd9" />
+
+
 
 
 
