@@ -154,7 +154,7 @@ The dialogue works! For the component, you will initially have to press E to act
 
 <img width="1081" height="335" alt="image" src="https://github.com/user-attachments/assets/e4df3192-4759-467f-999d-73acd11c81eb" />
 
-
+FOR TIME JOURNAL: 3/12/2026 - 2 hours / Worked on Component 4
 
 
 
