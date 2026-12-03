@@ -148,6 +148,11 @@ Building on top of this, I managed to make it so when you press E the dialogue U
 
 My next objective is to make it simpler to both use and customize.
 
+<img width="1154" height="657" alt="image" src="https://github.com/user-attachments/assets/018eaae0-8585-4ca3-b387-68ad5ec33210" />
+
+The dialogue works! For the component, you will initially have to press E to activate the dialogue, where it types out a sentence, and your response is yes or no.
+
+
 
 
 
