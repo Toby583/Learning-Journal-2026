@@ -146,6 +146,8 @@ Building on top of this, I managed to make it so when you press E the dialogue U
 
 <img width="602" height="833" alt="image" src="https://github.com/user-attachments/assets/86485a02-cdae-49c1-bfcd-b7c1a9701e26" />
 
+My next objective is to make it simpler to both use and customize.
+
 
 
 
