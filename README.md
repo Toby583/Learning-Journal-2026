@@ -152,6 +152,9 @@ My next objective is to make it simpler to both use and customize.
 
 The dialogue works! For the component, you will initially have to press E to activate the dialogue, where it types out a sentence, and your response is yes or no.
 
+<img width="1081" height="335" alt="image" src="https://github.com/user-attachments/assets/e4df3192-4759-467f-999d-73acd11c81eb" />
+
+
 
 
 
