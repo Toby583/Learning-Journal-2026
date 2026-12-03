@@ -126,7 +126,7 @@ FOR TIME JOURNAL: 27/11/2026 - 1 hour / Finished component 3 - Moving Platforms
 
 # 29 11 2026 - COMPONENT 3 - Moving Platforms
 
-Today I finished up component 3 by writing the documentation. My next component will be a quest system.
+Today I finished up component 3 by writing the documentation. My next component will be a dialogue system.
 
 <img width="1814" height="755" alt="image" src="https://github.com/user-attachments/assets/d05df593-4e37-4842-a86b-5c99f19e7403" />
 
@@ -134,7 +134,8 @@ FOR TIME JOURNAL: 29/11/2026 - 1 hour / Wrote the documentation for Component 3
 
 # 03 12 2026 - COMPONENT 4 - Quests
 
-Today I started work on my final component by creating a github repositry and my unity project, where I'm making a quests component for 3D. 
+Today I started work on my final component by creating a github repositry and my unity project, where I'm making a dialogue system for 3D.
+
 
 
 
