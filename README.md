@@ -132,9 +132,11 @@ Today I finished up component 3 by writing the documentation. My next component 
 
 FOR TIME JOURNAL: 29/11/2026 - 1 hour / Wrote the documentation for Component 3
 
-# 03 12 2026 - COMPONENT 4 - Quests
+# 03 12 2026 - COMPONENT 4 - Dialogue system
 
 Today I started work on my final component by creating a github repositry and my unity project, where I'm making a dialogue system for 3D.
+
+I am not confident on starting this so I'm using a tutorial to get me going: https://www.youtube.com/watch?v=8oTYabhj248
 
 
 
