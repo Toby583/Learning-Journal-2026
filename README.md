@@ -138,6 +138,11 @@ Today I started work on my final component by creating a github repositry and my
 
 I am not confident on starting this so I'm using a tutorial to get me going: https://www.youtube.com/watch?v=8oTYabhj248
 
+From this tutorial, I am using its section for typing the lines instead of instantly showing them.
+
+<img width="822" height="713" alt="image" src="https://github.com/user-attachments/assets/91a8404d-d490-4075-96a0-ec84148f16b3" />
+
+
 
 
 
