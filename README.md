@@ -150,11 +150,20 @@ My next objective is to make it simpler to both use and customize.
 
 <img width="1154" height="657" alt="image" src="https://github.com/user-attachments/assets/018eaae0-8585-4ca3-b387-68ad5ec33210" />
 
-The dialogue works! For the component, you will initially have to press E to activate the dialogue, where it types out a sentence, and your response is yes or no.
+The dialogue works! For the component, you will initially have to press E to activate the dialogue, where it types out a sentence, and your response is yes or no. Now, I will start writing the documentation.
 
 <img width="1081" height="335" alt="image" src="https://github.com/user-attachments/assets/e4df3192-4759-467f-999d-73acd11c81eb" />
 
 FOR TIME JOURNAL: 3/12/2026 - 2 hours / Worked on Component 4
+
+
+
+# 11 12 2026
+
+Today I continued to work on the documentation for the component 
+
+<img width="1894" height="925" alt="image" src="https://github.com/user-attachments/assets/7fe1f7b3-bb67-410e-9f72-dbc2b64b2e00" />
+
 
 
 
