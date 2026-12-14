@@ -156,13 +156,16 @@ The dialogue works! For the component, you will initially have to press E to act
 
 FOR TIME JOURNAL: 3/12/2026 - 2 hours / Worked on Component 4
 
-
-
 # 11 12 2026
 
 Today I continued to work on the documentation for the component 
 
 <img width="1894" height="925" alt="image" src="https://github.com/user-attachments/assets/7fe1f7b3-bb67-410e-9f72-dbc2b64b2e00" />
+FOR TIME JOURNAL: 11/12/2026 - 1 hour / Worked on documentation for component 4 
+
+# 14 12 2026
+
+Started to create the prototype, implementing all of the components into one scene. 
 
 
 
