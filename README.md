@@ -166,6 +166,13 @@ FOR TIME JOURNAL: 11/12/2026 - 1 hour / Worked on documentation for component 4
 # 14 12 2026
 
 Started to create the prototype, implementing all of the components into one scene. 
+FOR TIME JOURNAL: 14/12/2026 - 1 hour / Started to work on implementing the components into one screen
+
+# 17 12 2026
+
+Today was the submission day and I was unable to finish my work in time, so I'm using the extra week we have to finish it. Today I implemented every component into a scene, the next step will be to make a playable
+prototype out of them collectively.
+FOR TIME JOURNAL: 17/12/2026 - 30 mins / Implemented components into prototype
 
 
 
