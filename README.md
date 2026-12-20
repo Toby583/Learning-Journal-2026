@@ -174,6 +174,14 @@ Today was the submission day and I was unable to finish my work in time, so I'm 
 prototype out of them collectively.
 FOR TIME JOURNAL: 17/12/2026 - 30 mins / Implemented components into prototype
 
+# 20 12 2026
+
+Today I worked on thew prototype, where I've made a course you have to pass to win, I have almost completed it.
+
+<img width="1127" height="617" alt="image" src="https://github.com/user-attachments/assets/16b48278-5cfa-422c-9e8f-693259a1428c" />
+FOR TIME JOURNAL: 20/12/2026 - 1 hour / Worked on prototype
+
+
 
 
 
