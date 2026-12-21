@@ -181,6 +181,10 @@ Today I worked on thew prototype, where I've made a course you have to pass to w
 <img width="1127" height="617" alt="image" src="https://github.com/user-attachments/assets/16b48278-5cfa-422c-9e8f-693259a1428c" />
 FOR TIME JOURNAL: 20/12/2026 - 1 hour / Worked on prototype
 
+# 21 12 2026
+
+Today I finished the prototype, it conveying all 4 components of: interaction, health & damage, moving platforms, and dialogue. In addition, I changed the health and damage system to use ontriggerenter instead of checking the distance, since its much easier. I have kept the distance calculations for the interaction system.
+
 
 
 
