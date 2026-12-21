@@ -5,10 +5,10 @@
 Today I brainstormed what components and prototype I wanted to make.
 My current idea is to make a prototype around trying to escape a radioactive facility, trying to avoid areas that contain radiation, and making sure your health is high enough to survive high radiation areas. This would need components of:
 
-- Player controller - 3D
+- Moving platforms
 - Health and damage system
 - Interaction system
-- 
+- Dialogue system
 
 This would be extremely exciting and fun to do.
 
